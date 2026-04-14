@@ -1,0 +1,9 @@
+[package]
+name = "tsdb"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dashmap = "6.1.0"
+roaring = "0.11.3"
+tdigest = "0.2.3"
